@@ -1,1 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALTAPASS HANDS TOGETHER CORP | altapasshandstogether.bond</title>
+  <meta name="description" content="Official website of ALTAPASS HANDS TOGETHER CORP (EIN: 33-1614926), a Greensburg, Kentucky 501(c)(3) nonprofit dedicated to neighbor-to-neighbor mutual aid, rural family assistance, senior support, and community resilience." />
 
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Lora & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            hearth: {
+              950: '#132119',
+              900: '#1C3125',
+              800: '#274434',
+              700: '#355B46',
+              200: '#CBE0D3',
+              100: '#E7F2EC',
+              50: '#F4F9F6',
+            },
+            ochre: {
+              700: '#9A5116',
+              600: '#B8641E',
+              500: '#D4782A',
+              400: '#E6954C',
+              100: '#FCECD9',
+              50: '#FEF7EE',
+            },
+            linen: {
+              200: '#E5DDD0',
+              100: '#F2ECE2',
+              50: '#FAF7F2',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Smooth view transitions */
+    .page-view {
+      display: none;
+      animation: hearthFade 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes hearthFade {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* Subtle Kentucky rolling hills & woven linen texture */
+    .meadow-texture {
+      background-image:
+        radial-gradient(circle at 12% 18%, rgba(212, 120, 42, 0.07) 0%, transparent 42%),
+        radial-gradient(circle at 88% 22%, rgba(28, 49, 37, 0.06) 0%, transparent 45%),
+        linear-gradient(to right, rgba(28, 49, 37, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(28, 49, 37, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px;
+    }
+  </style>
+</head>
+<body class="bg-linen-50 text-hearth-950 font-sans antialiased flex flex-col min-h-screen selection:bg-ochre-100 selection:text-ochre-700">
+
+  <!-- Top Official Nonprofit Verification Ribbon -->
+  <div class="bg-hearth-950 text-linen-100 text-xs py-2.5 px-4 border-b border-hearth-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-2 font-bold tracking-wide text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-ochre-500"></span>
+          ALTAPASS HANDS TOGETHER CORP
+        </span>
+        <span class="hidden md:inline text-hearth-700">&bull;</span>
+        <span class="text-hearth-200">501(c)(3) Nonprofit &bull; Federal EIN: <strong class="text-white font-mono">33-1614926</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-400 hover:text-white underline decoration-ochre-500 underline-offset-2 transition">
+          query@altapasshandstogether.bond
+        </a>
+        <span class="hidden lg:inline text-hearth-200/80">1568 EBENEZER RD, GREENSBURG KY 42743</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-linen-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Emblem & Title -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-hearth-900 group-hover:bg-ochre-500 transition-colors flex items-center justify-center text-white shadow-sm shrink-0">
+            <!-- Custom Helping Hands & Hearth Roof SVG Emblem -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M6.5 14.5c1.5-1.5 3.8-1.5 5.5 0 1.7-1.5 4-1.5 5.5 0" />
+              <path d="M5 17.5c2.2 2.2 4.8 3 7 3s4.8-.8 7-3" />
+              <circle cx="12" cy="9.5" r="1.3" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-sm sm:text-base lg:text-lg tracking-tight text-hearth-950 leading-none">
+              ALTAPASS HANDS TOGETHER CORP
+            </span>
+            <span class="font-semibold text-[11px] tracking-widest text-ochre-700 uppercase mt-1">
+              Greensburg, Kentucky &bull; Neighbor-to-Neighbor Aid
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-1.5" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Home
+          </a>
+          <a href="#about" data-route="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            About Us
+          </a>
+          <a href="#contact" data-route="contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Contact Us
+          </a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Privacy Policy
+          </a>
+          <a href="#terms" data-route="terms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">
+            Terms of Use
+          </a>
+        </nav>
+
+        <!-- Desktop Action Button -->
+        <div class="hidden md:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-ochre-500 hover:bg-ochre-600 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Lend a Hand</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-hearth-950 hover:bg-linen-100 focus:outline-none focus:ring-2 focus:ring-hearth-900">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-linen-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Home
+      </a>
+      <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        About Us
+      </a>
+      <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Contact Us
+      </a>
+      <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Privacy Policy
+      </a>
+      <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">
+        Terms of Use
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <!-- Hero Section -->
+      <div class="relative bg-linen-50 meadow-texture border-b border-linen-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Column: Mission Statement & Dual CTAs -->
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-hearth-100 border border-hearth-700/20 text-xs sm:text-sm font-semibold text-hearth-900">
+                <span class="w-2 h-2 rounded-full bg-ochre-500"></span>
+                <span>Greensburg, Kentucky &bull; 501(c)(3) Nonprofit (EIN: 33-1614926)</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-bold tracking-tight leading-[1.13] text-hearth-950">
+                Joining Hands Across Rural Kentucky to Lift Every <span class="italic text-ochre-600">Neighbor &amp; Family</span>
+              </h1>
+
+              <p class="text-base sm:text-lg text-hearth-900/85 leading-relaxed max-w-xl">
+                <strong>ALTAPASS HANDS TOGETHER CORP</strong> unites volunteers, local growers, faith and civic partners, and generous donors in Green County and surrounding rural communities to deliver practical relief, senior care, and seasonal family stability.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-ochre-500 hover:bg-ochre-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
+                  <span>Request Support or Volunteer</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-linen-100 text-hearth-950 border border-linen-200 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all">
+                  <span>Our Kentucky Story</span>
+                </a>
+              </div>
+
+              <!-- Quick Official Registry Strip -->
+              <div class="pt-4 border-t border-linen-200 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-hearth-800">
+                <span><strong>Official Domain:</strong> altapasshandstogether.bond</span>
+                <span><strong>Federal EIN:</strong> <span class="font-mono font-bold text-hearth-950">33-1614926</span></span>
+              </div>
+            </div>
+
+            <!-- Right Column: Kentucky Community Photography + Floating Impact Badge -->
+            <div class="lg:col-span-6">
+              <div class="relative">
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gradient-to-br from-hearth-900 to-ochre-700 aspect-[4/3] relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80"
+                    alt="Volunteers and neighbors harvesting fresh local produce and food boxes for rural families"
+                    class="w-full h-full object-cover"
+                    onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                  />
+                  <!-- Graceful Fallback Illustration -->
+                  <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                    <svg class="w-16 h-16 text-ochre-400 mb-3" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5M5 17.5c2.2 2.2 4.8 3 7 3s4.8-.8 7-3" />
+                    </svg>
+                    <p class="font-display text-2xl font-bold">ALTAPASS HANDS TOGETHER CORP</p>
+                    <p class="text-sm text-hearth-100 mt-1">Neighbor-to-Neighbor Aid &bull; Greensburg, Kentucky</p>
+                  </div>
+                </div>
+
+                <!-- Floating Impact Card -->
+                <div class="sm:absolute sm:-bottom-6 sm:-left-6 mt-4 sm:mt-0 bg-hearth-900 text-white rounded-2xl p-5 shadow-xl border border-hearth-700 max-w-xs">
+                  <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-ochre-500 flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="text-xs uppercase tracking-wider text-ochre-400 font-bold">Rural Stewardship</p>
+                      <p class="font-display text-base font-bold text-white">Hands Joined in Service</p>
+                    </div>
+                  </div>
+                  <p class="text-xs text-hearth-100 mt-2.5 leading-relaxed">
+                    Delivering pantry staples, winter heating assistance, home safety repairs, and youth school supplies across Green County, KY.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Three-Card Community Commitment Strip -->
+          <div class="grid sm:grid-cols-3 gap-4 sm:gap-6 mt-14 sm:mt-20">
+            <div class="bg-white rounded-2xl p-6 border border-linen-200 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-ochre-100 text-ochre-700 flex items-center justify-center shrink-0 font-display font-bold text-lg">
+                KY
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-hearth-700">Local Rootedness</p>
+                <p class="font-display font-bold text-lg text-hearth-950">Greensburg &amp; Green County</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-linen-200 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-hearth-100 text-hearth-900 flex items-center justify-center shrink-0 font-display font-bold text-sm font-mono">
+                501c3
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-hearth-700">Verified Public Charity</p>
+                <p class="font-display font-bold text-lg text-hearth-950">Federal EIN: 33-1614926</p>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 border border-linen-200 shadow-sm flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-hearth-900 text-white flex items-center justify-center shrink-0 font-display font-bold text-lg">
+                100%
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-hearth-700">Neighbor-Led Care</p>
+                <p class="font-display font-bold text-lg text-hearth-950">Direct Rural Family Relief</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Four Core Pillars of Service -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div class="max-w-2xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-ochre-700 mb-2">Core Mission Pillars</p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-hearth-950">
+              How We Stand Shoulder-to-Shoulder With Rural Neighbors
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-hearth-800/85 max-w-md">
+            Practical, compassionate help delivered directly to households across Greensburg and rural central Kentucky.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Pillar 1: Rural Food Pantry & Harvest Sharing -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-linen-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-44 bg-gradient-to-br from-hearth-900 to-hearth-700 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80"
+                alt="Volunteers packing boxes of pantry staples and fresh produce for local families"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-11 h-11" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17" />
+                </svg>
+              </div>
+              <span class="absolute top-3 left-3 bg-hearth-950/85 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                01 &bull; Food Security
+              </span>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="font-display text-lg font-bold text-hearth-950 mb-2">Rural Food Pantry &amp; Harvest Share</h3>
+              <p class="text-sm text-hearth-800/90 leading-relaxed flex-grow">
+                Providing nutritious pantry boxes, farm-fresh produce distributions, and mobile grocery drop-offs for rural households facing food insecurity.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 2: Senior Home Safety & Weatherization -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-linen-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-44 bg-gradient-to-br from-ochre-600 to-hearth-900 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+                alt="Community volunteer helping an older adult with home safety and weatherization care"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-11 h-11" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3" />
+                </svg>
+              </div>
+              <span class="absolute top-3 left-3 bg-hearth-950/85 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                02 &bull; Elder Care
+              </span>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="font-display text-lg font-bold text-hearth-950 mb-2">Senior Care &amp; Home Weatherization</h3>
+              <p class="text-sm text-hearth-800/90 leading-relaxed flex-grow">
+                Supporting older Kentucky residents with winter firewood and heating relief, wheelchair ramp repairs, smoke detector checks, and wellness visits.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Youth & Back-to-School Readiness -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-linen-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-44 bg-gradient-to-br from-hearth-700 to-hearth-950 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                alt="School backpacks, notebooks, and educational supplies organized for local students"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-11 h-11" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                </svg>
+              </div>
+              <span class="absolute top-3 left-3 bg-hearth-950/85 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                03 &bull; Youth &amp; Families
+              </span>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="font-display text-lg font-bold text-hearth-950 mb-2">Youth Supplies &amp; Seasonal Family Aid</h3>
+              <p class="text-sm text-hearth-800/90 leading-relaxed flex-grow">
+                Equipping local students with backpacks, winter coats, and school essentials while helping working families bridge unexpected medical or utility emergencies.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 4: Storm & Emergency Community Resilience -->
+          <article class="bg-white rounded-3xl overflow-hidden border border-linen-200 shadow-sm hover:shadow-lg transition-all flex flex-col group">
+            <div class="h-44 bg-gradient-to-br from-hearth-800 to-ochre-700 relative overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80"
+                alt="Neighbors joining hands in community volunteer service and rural resilience"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center text-white">
+                <svg class="w-11 h-11" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                </svg>
+              </div>
+              <span class="absolute top-3 left-3 bg-hearth-950/85 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">
+                04 &bull; Resilience
+              </span>
+            </div>
+            <div class="p-6 flex flex-col flex-grow">
+              <h3 class="font-display text-lg font-bold text-hearth-950 mb-2">Storm &amp; Crisis Neighbor Response</h3>
+              <p class="text-sm text-hearth-800/90 leading-relaxed flex-grow">
+                Mobilizing rapid volunteer crews for downed-limb cleanup, emergency water and hygiene kits, and neighbor check-ins after severe Kentucky weather.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Interactive Community Support Programs Explorer -->
+      <div class="bg-hearth-50 border-y border-linen-200 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 space-y-4">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-hearth-900 bg-hearth-100 px-3.5 py-1 rounded-full">
+                Interactive Program Explorer
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-hearth-950">
+                Community Support Programs in Green County
+              </h2>
+              <p class="text-hearth-800/85 text-sm sm:text-base leading-relaxed">
+                Select a program track to learn how <strong>ALTAPASS HANDS TOGETHER CORP</strong> coordinates practical aid and volunteer action around Greensburg, Kentucky.
+              </p>
+              <div class="pt-2 text-xs text-hearth-800 space-y-1">
+                <p><strong>ALTAPASS HANDS TOGETHER CORP</strong> &bull; EIN: <span class="font-mono font-bold text-hearth-950">33-1614926</span></p>
+                <p>1568 EBENEZER RD, GREENSBURG KY 42743</p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="bg-white rounded-3xl p-6 sm:p-8 border border-linen-200 shadow-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-6" role="tablist" aria-label="Community Support Programs">
+                  <button type="button" data-program="pantry" class="program-tab px-4 py-2.5 rounded-xl text-xs font-bold border transition text-center bg-hearth-900 text-white border-hearth-900">
+                    Pantry &amp; Harvest Aid
+                  </button>
+                  <button type="button" data-program="seniors" class="program-tab px-4 py-2.5 rounded-xl text-xs font-bold border transition text-center bg-linen-50 text-hearth-950 border-linen-200 hover:bg-linen-100">
+                    Senior &amp; Home Care
+                  </button>
+                  <button type="button" data-program="families" class="program-tab px-4 py-2.5 rounded-xl text-xs font-bold border transition text-center bg-linen-50 text-hearth-950 border-linen-200 hover:bg-linen-100">
+                    Youth &amp; Crisis Relief
+                  </button>
+                </div>
+
+                <div class="bg-linen-50 rounded-2xl p-6 border border-linen-200 space-y-4">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <h3 id="prog-title" class="font-display font-bold text-xl text-hearth-950">
+                      Neighbor Pantry Boxes &amp; Rural Mobile Deliveries
+                    </h3>
+                    <span id="prog-badge" class="inline-block self-start sm:self-auto px-3 py-1 rounded-full bg-ochre-100 text-ochre-700 text-xs font-bold">
+                      Year-Round Relief
+                    </span>
+                  </div>
+                  <p id="prog-desc" class="text-sm text-hearth-900/85 leading-relaxed">
+                    Bi-weekly pantry distributions and volunteer home drop-offs providing shelf-stable staples, fresh Kentucky produce, and household essentials to families and homebound neighbors across Green County.
+                  </p>
+                  <div id="prog-tags" class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-3 py-1 rounded-lg bg-white border border-linen-200 text-hearth-950 text-xs font-semibold">Bi-Weekly Food Boxes</span>
+                    <span class="px-3 py-1 rounded-lg bg-white border border-linen-200 text-hearth-950 text-xs font-semibold">Homebound Delivery</span>
+                    <span class="px-3 py-1 rounded-lg bg-white border border-linen-200 text-hearth-950 text-xs font-semibold">Local Farm Partnerships</span>
+                  </div>
+                  <div class="pt-3 border-t border-linen-200 flex items-center justify-between">
+                    <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-1.5 text-sm font-bold text-ochre-700 hover:text-ochre-600">
+                      <span id="prog-cta">Request Pantry Assistance or Volunteer &rarr;</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Call to Action Banner -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="bg-hearth-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl relative overflow-hidden flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl relative z-10">
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-ochre-400 bg-hearth-800 px-3.5 py-1 rounded-full border border-hearth-700">
+              Greensburg, KY 42743
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+              Join Hands With ALTAPASS HANDS TOGETHER CORP
+            </h2>
+            <p class="text-hearth-100 text-sm sm:text-base leading-relaxed">
+              Whether a neighbor needs a helping hand, a local church or business wants to partner, or you are verifying our 501(c)(3) status (EIN: <strong>33-1614926</strong>), contact us at <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-400 font-semibold underline">query@altapasshandstogether.bond</a> or by mail at <strong>1568 EBENEZER RD, GREENSBURG KY 42743</strong>.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0 relative z-10">
+            <a href="#contact" data-route="contact" class="nav-link bg-ochre-500 hover:bg-ochre-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+              Contact Us
+            </a>
+            <a href="#about" data-route="about" class="nav-link bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold px-6 py-3.5 rounded-xl transition">
+              About Our Mission
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <!-- About Us Header Banner -->
+      <div class="relative bg-hearth-900 text-white overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80"
+          alt="Golden morning sunlight over rolling green pastures and rural Kentucky countryside"
+          class="absolute inset-0 w-full h-full object-cover opacity-20"
+          onerror="this.style.display='none';"
+        />
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+          <p class="text-xs font-bold uppercase tracking-widest text-ochre-400 mb-2">Who We Are</p>
+          <h1 id="about-heading" class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            About ALTAPASS HANDS TOGETHER CORP
+          </h1>
+          <p class="text-hearth-100 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A Greensburg, Kentucky 501(c)(3) nonprofit organization built on the conviction that rural communities thrive when neighbors join hands in practical, compassionate service.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <!-- Left Column: Narrative, Mission, Vision & Guiding Values -->
+          <div class="lg:col-span-7 space-y-6 text-hearth-900 leading-relaxed">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-hearth-950">
+              Rooted in Kentucky Hospitality &amp; Mutual Stewardship
+            </h2>
+            <p>
+              In rural communities like <strong>Greensburg and Green County, Kentucky</strong>, distance between homes can sometimes make everyday challenges—such as recovering from illness, affording winter heating, or getting groceries for an elderly relative—feel isolating.
+            </p>
+            <p>
+              <strong>ALTAPASS HANDS TOGETHER CORP</strong> (Federal EIN: <strong>33-1614926</strong>) was organized to turn neighborly goodwill into dependable, coordinated action. Headquartered at <strong>1568 EBENEZER RD, GREENSBURG KY 42743</strong>, we connect local volunteers, civic groups, and compassionate supporters directly with families and seniors who need a steady hand.
+            </p>
+
+            <!-- Featured About Us Image Card -->
+            <div class="rounded-3xl overflow-hidden border border-linen-200 shadow-sm bg-gradient-to-r from-hearth-900 to-ochre-700">
+              <div class="aspect-[16/9] relative">
+                <img
+                  src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=1200&q=80"
+                  alt="Neighbors and volunteers joining hands together in unity and service"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex items-center justify-center text-white p-6 text-center">
+                  <p class="font-display text-xl font-bold">Neighbors Helping Neighbors Across Greensburg, Kentucky</p>
+                </div>
+              </div>
+              <div class="bg-white p-5 border-t border-linen-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-hearth-800">
+                <span class="font-bold text-hearth-950">Neighbor-to-Neighbor Service in Green County</span>
+                <span>1568 EBENEZER RD, GREENSBURG KY 42743</span>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-white p-6 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-ochre-700 uppercase tracking-wider mb-1">Our Mission</span>
+                <h3 class="font-display font-bold text-lg text-hearth-950 mb-2">Practical Aid With Dignity</h3>
+                <p class="text-sm text-hearth-800/90">To mobilize volunteers and community resources to provide food assistance, senior care, seasonal family relief, and crisis support across Greensburg and rural Kentucky.</p>
+              </div>
+              <div class="bg-white p-6 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-hearth-700 uppercase tracking-wider mb-1">Our Vision</span>
+                <h3 class="font-display font-bold text-lg text-hearth-950 mb-2">No Rural Neighbor Left Behind</h3>
+                <p class="text-sm text-hearth-800/90">A resilient, connected Kentucky community where every household is supported by neighbors who care, show up, and share resources generously.</p>
+              </div>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-hearth-950 pt-2">
+              Our Guiding Principles
+            </h3>
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+              <div class="bg-white p-5 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-ochre-700 uppercase tracking-wider mb-1">01 &bull; Respect &amp; Dignity</span>
+                <h4 class="font-display font-bold text-hearth-950 mb-1.5">Confidential, Compassionate Care</h4>
+                <p class="text-sm text-hearth-800/85">Every family and senior is welcomed with warmth, privacy, and genuine respect—never judgment.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-hearth-700 uppercase tracking-wider mb-1">02 &bull; Grassroots Action</span>
+                <h4 class="font-display font-bold text-hearth-950 mb-1.5">Local Hands, Direct Impact</h4>
+                <p class="text-sm text-hearth-800/85">Volunteers from right here in Green County pack boxes, deliver supplies, and check in on homebound neighbors.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-hearth-700 uppercase tracking-wider mb-1">03 &bull; Collaborative Spirit</span>
+                <h4 class="font-display font-bold text-hearth-950 mb-1.5">Stronger Together</h4>
+                <p class="text-sm text-hearth-800/85">We partner with local farmers, schools, civic groups, and churches to avoid duplication and reach rural roads effectively.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-linen-200 shadow-sm">
+                <span class="inline-block text-xs font-bold text-ochre-700 uppercase tracking-wider mb-1">04 &bull; Accountability</span>
+                <h4 class="font-display font-bold text-hearth-950 mb-1.5">501(c)(3) Stewardship</h4>
+                <p class="text-sm text-hearth-800/85">We uphold clear financial transparency and responsible stewardship of every dollar and in-kind gift entrusted to us.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Official 501(c)(3) Nonprofit Credentials Box -->
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-linen-200 shadow-md space-y-6">
+              <div class="border-b border-linen-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-hearth-700">Public Registry Profile</span>
+                <h2 class="font-display text-xl font-bold text-hearth-950 mt-1">Official Nonprofit Credentials</h2>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Legal Organization Name</dt>
+                  <dd class="font-bold text-hearth-950 text-base mt-0.5">ALTAPASS HANDS TOGETHER CORP</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-hearth-950 text-base mt-0.5">33-1614926</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Tax-Exempt Status</dt>
+                  <dd class="font-medium text-hearth-900 mt-0.5">501(c)(3) Public Charity Nonprofit</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Principal Address</dt>
+                  <dd class="font-medium text-hearth-900 mt-0.5">1568 EBENEZER RD, GREENSBURG KY 42743</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Official Email</dt>
+                  <dd class="mt-0.5">
+                    <a href="mailto:query@altapasshandstogether.bond" class="font-semibold text-ochre-700 hover:underline break-all">
+                      query@altapasshandstogether.bond
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-hearth-700/75">Official Domain</dt>
+                  <dd class="font-semibold text-hearth-950 mt-0.5">altapasshandstogether.bond</dd>
+                </div>
+              </dl>
+
+              <div class="pt-2">
+                <a href="#contact" data-route="contact" class="nav-link w-full inline-flex items-center justify-center bg-hearth-900 hover:bg-hearth-800 text-white font-semibold py-3.5 px-5 rounded-xl transition">
+                  Connect With ALTAPASS HANDS TOGETHER CORP
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="bg-hearth-900 text-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-ochre-400 mb-2">Get In Touch</p>
+          <h1 id="contact-heading" class="font-display text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            Contact Us
+          </h1>
+          <p class="text-hearth-100 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Reach out to <strong>ALTAPASS HANDS TOGETHER CORP</strong> to request rural family or senior assistance, volunteer in Green County, donate pantry or seasonal supplies, or verify our 501(c)(3) nonprofit status.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+
+          <!-- Left Column: Official Organization Credentials Card -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-linen-200 shadow-sm space-y-6">
+              <div>
+                <span class="inline-block text-xs font-bold uppercase tracking-wider text-ochre-700 bg-ochre-50 px-3 py-1 rounded-full mb-2">
+                  Official Directory
+                </span>
+                <h2 class="font-display text-2xl font-bold text-hearth-950">
+                  ALTAPASS HANDS TOGETHER CORP
+                </h2>
+                <p class="text-sm text-hearth-800/80 mt-1">
+                  Official organizational details for community assistance requests, partnerships, and grant verification.
+                </p>
+              </div>
+
+              <div class="space-y-5 pt-2">
+                <!-- Organization Name -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-hearth-100 text-hearth-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-hearth-700/75">Organization Name</p>
+                    <p class="font-bold text-hearth-950 text-base">ALTAPASS HANDS TOGETHER CORP</p>
+                  </div>
+                </div>
+
+                <!-- Email + One-Click Copy Button -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-ochre-100 text-ochre-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="text-xs font-bold uppercase tracking-wider text-hearth-700/75">Email</p>
+                    <a href="mailto:query@altapasshandstogether.bond" class="font-semibold text-ochre-700 hover:underline break-all block mt-0.5">
+                      query@altapasshandstogether.bond
+                    </a>
+                    <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-hearth-950 bg-hearth-100 hover:bg-hearth-200 px-3 py-1.5 rounded-lg transition">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                      </svg>
+                      <span id="copy-email-label">Copy Email Address</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Federal EIN -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-hearth-100 text-hearth-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-hearth-700/75">Federal EIN</p>
+                    <p class="font-mono font-bold text-hearth-950 text-base">33-1614926</p>
+                  </div>
+                </div>
+
+                <!-- Address -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-ochre-100 text-ochre-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-hearth-700/75">Address</p>
+                    <p class="font-bold text-hearth-950 text-base">1568 EBENEZER RD, GREENSBURG KY 42743</p>
+                  </div>
+                </div>
+
+                <!-- Official Domain -->
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-hearth-100 text-hearth-900 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-hearth-700/75">Official Domain</p>
+                    <p class="font-semibold text-hearth-950 text-base">altapasshandstogether.bond</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-linen-200 shadow-sm">
+              <h2 class="font-display text-2xl font-bold text-hearth-950 mb-2">Send Us a Message</h2>
+              <p class="text-sm text-hearth-800/80 mb-6">
+                Whether you are a neighbor seeking assistance, a local volunteer, or a donor or partner organization, we will respond promptly.
+              </p>
+
+              <!-- Form Validation & Confirmation Alert -->
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-hearth-950 mb-1.5">Full Name *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="e.g., Sarah Jenkins" class="w-full px-4 py-3 rounded-xl border border-linen-200 bg-linen-50/70 text-hearth-950 focus:outline-none focus:ring-2 focus:ring-hearth-900 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-hearth-950 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-linen-200 bg-linen-50/70 text-hearth-950 focus:outline-none focus:ring-2 focus:ring-hearth-900 focus:bg-white transition" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="contact-topic" class="block text-sm font-semibold text-hearth-950 mb-1.5">How Can We Help?</label>
+                  <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-linen-200 bg-linen-50/70 text-hearth-950 focus:outline-none focus:ring-2 focus:ring-hearth-900 focus:bg-white transition">
+                    <option value="Neighbor & Family Assistance Request">Neighbor &amp; Family Assistance Request</option>
+                    <option value="Senior Care & Home Safety Support">Senior Care &amp; Home Safety Support</option>
+                    <option value="Volunteer Sign-Up (Green County, KY)">Volunteer Sign-Up (Green County, KY)</option>
+                    <option value="Donations, In-Kind Supplies & Local Partnerships">Donations, In-Kind Supplies &amp; Local Partnerships</option>
+                    <option value="501(c)(3) Verification & General Inquiry (EIN: 33-1614926)">501(c)(3) Verification &amp; General Inquiry (EIN: 33-1614926)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-hearth-950 mb-1.5">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="Share how ALTAPASS HANDS TOGETHER CORP can assist you or how you would like to get involved..." class="w-full px-4 py-3 rounded-xl border border-linen-200 bg-linen-50/70 text-hearth-950 focus:outline-none focus:ring-2 focus:ring-hearth-900 focus:bg-white transition"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                  <p class="text-xs text-hearth-700/80">
+                    Direct email: <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-700 font-semibold hover:underline">query@altapasshandstogether.bond</a>
+                  </p>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 bg-ochre-500 hover:bg-ochre-600 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+                    <span>Send Message</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                    </svg>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-hearth-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-ochre-400 mb-2">Legal &amp; Neighbor Confidentiality</p>
+          <h1 id="privacy-heading" class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Privacy Policy
+          </h1>
+          <p class="text-hearth-100 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>altapasshandstogether.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-linen-200 shadow-sm space-y-8 text-hearth-900 leading-relaxed">
+
+          <div class="p-4 sm:p-5 rounded-2xl bg-hearth-50 border border-hearth-200 text-sm text-hearth-950">
+            <strong>ALTAPASS HANDS TOGETHER CORP</strong> (Federal EIN: <strong>33-1614926</strong>), located at <strong>1568 EBENEZER RD, GREENSBURG KY 42743</strong>, is deeply committed to protecting the privacy, dignity, and personal trust of neighbors requesting assistance, volunteers, donors, and visitors to <strong>altapasshandstogether.bond</strong>.
+          </div>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">1. Information We Collect</h2>
+            <p>We collect only personal information voluntarily provided to carry out our charitable programs:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li><strong>Neighbor &amp; Family Assistance Inquiries:</strong> Name, email address, and support needs submitted through our contact form or sent directly to <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-700 underline">query@altapasshandstogether.bond</a>.</li>
+              <li><strong>Volunteer Coordination Records:</strong> Contact information, availability, and service skills shared by community volunteers in Green County and surrounding Kentucky areas.</li>
+              <li><strong>Donor &amp; Contribution Records:</strong> Donor name, mailing address, email, and donation history retained strictly to issue IRS 501(c)(3) tax-acknowledgment letters under EIN <strong>33-1614926</strong>. Payment card numbers are processed exclusively by PCI-DSS compliant payment providers and are never stored on our servers.</li>
+              <li><strong>Standard Technical Metrics:</strong> Non-identifying browser type, device category, and aggregated traffic logs used solely to keep the website secure, accessible, and reliable.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">2. Confidentiality of Assistance Recipients</h2>
+            <p>
+              <strong>ALTAPASS HANDS TOGETHER CORP</strong> treats all requests for food assistance, senior home care, or emergency relief with strict confidentiality. Recipient names, home addresses, and household details are accessible only to authorized program coordinators directly arranging delivery or support, and are never publicly disclosed without explicit written consent.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">3. Donor Privacy &amp; Strict Non-Sale Policy</h2>
+            <p>
+              <strong>ALTAPASS HANDS TOGETHER CORP</strong> does <strong>not</strong> sell, rent, trade, or lease donor lists, volunteer rosters, or assistance recipient records to third-party marketers, commercial advertisers, or data brokers. Information is shared only with trusted operational service providers bound by confidentiality obligations, or when required by applicable law.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">4. Data Security &amp; Retention</h2>
+            <p>
+              We protect information submitted through <strong>altapasshandstogether.bond</strong> using HTTPS/TLS encryption and administrative access safeguards, retaining records only as long as needed to fulfill our charitable services or satisfy Commonwealth of Kentucky and federal nonprofit recordkeeping laws.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">5. Governing Law &amp; Privacy Contact</h2>
+            <p>
+              This Privacy Policy is governed by the laws of the <strong>Commonwealth of Kentucky</strong>. You may request access to, correction of, or deletion of your personal contact details at any time by contacting us:
+            </p>
+            <div class="bg-linen-50 p-4 rounded-2xl border border-linen-200 text-sm space-y-1">
+              <p><strong>Organization:</strong> ALTAPASS HANDS TOGETHER CORP</p>
+              <p><strong>Federal EIN:</strong> 33-1614926</p>
+              <p><strong>Email:</strong> <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-700 font-semibold hover:underline">query@altapasshandstogether.bond</a></p>
+              <p><strong>Address:</strong> 1568 EBENEZER RD, GREENSBURG KY 42743</p>
+              <p><strong>Official Domain:</strong> altapasshandstogether.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-hearth-900 text-white py-14 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-widest text-ochre-400 mb-2">Legal &amp; Governance</p>
+          <h1 id="terms-heading" class="font-display text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Terms of Use
+          </h1>
+          <p class="text-hearth-100 text-sm sm:text-base">
+            Effective Date: January 1, 2026 &bull; Official Domain: <strong>altapasshandstogether.bond</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-linen-200 shadow-sm space-y-8 text-hearth-900 leading-relaxed">
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">1. Acceptance of Terms</h2>
+            <p>
+              Welcome to <strong>altapasshandstogether.bond</strong>, the official website of <strong>ALTAPASS HANDS TOGETHER CORP</strong> (Federal EIN: <strong>33-1614926</strong>). By accessing or using this website, you agree to comply with and be bound by these Terms of Use and our Privacy Policy. If you do not agree with these Terms, please discontinue use of the website.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">2. Charitable Purpose &amp; Community Program Availability</h2>
+            <p>
+              <strong>ALTAPASS HANDS TOGETHER CORP</strong> operates exclusively for charitable and community relief purposes under Internal Revenue Code Section 501(c)(3). All food pantry distributions, senior home care projects, and emergency assistance programs are subject to available volunteer capacity, donated supplies, and charitable funding in Green County and surrounding Kentucky communities.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">3. Charitable Contributions</h2>
+            <p>
+              Financial contributions and in-kind donations made to <strong>ALTAPASS HANDS TOGETHER CORP</strong> (EIN: <strong>33-1614926</strong>) directly support our rural neighbor assistance mission and are tax-deductible to the fullest extent permitted by law. Unless an explicit processing error occurs, charitable donations are final and non-refundable once processed.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">4. Permitted &amp; Prohibited Conduct</h2>
+            <p>Visitors agree to use <strong>altapasshandstogether.bond</strong> lawfully and respectfully. You agree not to:</p>
+            <ul class="list-disc pl-6 space-y-2 text-sm sm:text-base">
+              <li>Submit false, fraudulent, defamatory, or misleading information through our contact forms.</li>
+              <li>Attempt to disrupt, probe, or compromise the security or availability of the website.</li>
+              <li>Use automated scrapers, bots, or harvesting tools to collect email addresses or site content for commercial solicitation.</li>
+              <li>Misrepresent your affiliation with <strong>ALTAPASS HANDS TOGETHER CORP</strong>.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">5. Intellectual Property &amp; Disclaimer of Warranties</h2>
+            <p>
+              All text, organizational branding, logos, original graphics, and layouts published on <strong>altapasshandstogether.bond</strong> are the property of <strong>ALTAPASS HANDS TOGETHER CORP</strong> unless otherwise credited. This website is provided on an "as is" and "as available" basis without warranties of any kind, express or implied.
+            </p>
+          </section>
+
+          <section class="space-y-3">
+            <h2 class="font-display text-xl font-bold text-hearth-950">6. Governing Law &amp; Contact Information</h2>
+            <p>
+              These Terms of Use shall be governed by and construed in accordance with the laws of the <strong>Commonwealth of Kentucky</strong>, without regard to its conflict of law principles. Questions regarding these Terms may be directed to:
+            </p>
+            <div class="bg-linen-50 p-4 rounded-2xl border border-linen-200 text-sm space-y-1">
+              <p><strong>ALTAPASS HANDS TOGETHER CORP</strong> (EIN: 33-1614926)</p>
+              <p><strong>Email:</strong> <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-700 font-semibold hover:underline">query@altapasshandstogether.bond</a></p>
+              <p><strong>Address:</strong> 1568 EBENEZER RD, GREENSBURG KY 42743</p>
+              <p><strong>Official Domain:</strong> altapasshandstogether.bond</p>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site-Wide Footer -->
+  <footer class="bg-hearth-950 text-linen-200 border-t border-hearth-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-hearth-800">
+
+        <!-- Organization Identity -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-ochre-500 flex items-center justify-center text-white shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M6.5 14.5c1.5-1.5 3.8-1.5 5.5 0 1.7-1.5 4-1.5 5.5 0" />
+                <path d="M5 17.5c2.2 2.2 4.8 3 7 3s4.8-.8 7-3" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-white text-base tracking-tight">ALTAPASS HANDS TOGETHER CORP</p>
+              <p class="text-xs text-hearth-200/80">altapasshandstogether.bond</p>
+            </div>
+          </div>
+          <p class="text-sm text-hearth-200/85 leading-relaxed">
+            A Greensburg, Kentucky 501(c)(3) nonprofit dedicated to neighbor-to-neighbor mutual aid, rural food security, senior home care, and community resilience.
+          </p>
+          <div class="text-xs text-linen-100 space-y-1 pt-1">
+            <p><span class="text-hearth-200/75">Federal EIN:</span> <strong class="text-white font-mono">33-1614926</strong></p>
+            <p><span class="text-hearth-200/75">Address:</span> 1568 EBENEZER RD, GREENSBURG KY 42743</p>
+            <p>
+              <span class="text-hearth-200/75">Email:</span>
+              <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-400 hover:text-white underline">
+                query@altapasshandstogether.bond
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Navigation</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" data-route="home" class="nav-link hover:text-white transition">Home</a></li>
+            <li><a href="#about" data-route="about" class="nav-link hover:text-white transition">About Us</a></li>
+            <li><a href="#contact" data-route="contact" class="nav-link hover:text-white transition">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Governance & Policies -->
+        <div class="md:col-span-4 space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white">Governance &amp; Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#privacy" data-route="privacy" class="nav-link hover:text-white transition">Privacy Policy</a></li>
+            <li><a href="#terms" data-route="terms" class="nav-link hover:text-white transition">Terms of Use</a></li>
+          </ul>
+          <p class="text-xs text-hearth-200/75 pt-2 leading-relaxed">
+            ALTAPASS HANDS TOGETHER CORP (EIN: 33-1614926) is a 501(c)(3) nonprofit organization governed by the laws of the Commonwealth of Kentucky.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-hearth-200/75">
+        <p>&copy; <span id="current-year">2026</span> ALTAPASS HANDS TOGETHER CORP. All rights reserved.</p>
+        <p>Official Website: <span class="text-linen-100 font-medium">altapasshandstogether.bond</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Client-Side Routing & Interactive Logic -->
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Hash-based multi-page navigation
+      function navigateTo(route, updateHash = true) {
+        const targetRoute = VALID_ROUTES.includes(route) ? route : 'home';
+
+        pageViews.forEach((section) => {
+          section.classList.toggle('active', section.id === `page-${targetRoute}`);
+        });
+
+        navLinks.forEach((link) => {
+          const linkRoute = link.getAttribute('data-route');
+          const isHeaderDesktopLink = link.closest('header nav');
+          const isMobileLink = link.classList.contains('mobile-nav-item');
+
+          if (isHeaderDesktopLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-hearth-100', 'text-hearth-950');
+              link.classList.remove('text-hearth-800', 'hover:text-hearth-950', 'hover:bg-linen-100');
+            } else {
+              link.classList.remove('bg-hearth-100', 'text-hearth-950');
+              link.classList.add('text-hearth-800', 'hover:text-hearth-950', 'hover:bg-linen-100');
+            }
+          }
+
+          if (isMobileLink) {
+            if (linkRoute === targetRoute) {
+              link.classList.add('bg-hearth-100', 'text-hearth-950');
+              link.classList.remove('text-hearth-800', 'hover:bg-linen-100');
+            } else {
+              link.classList.remove('bg-hearth-100', 'text-hearth-950');
+              link.classList.add('text-hearth-800', 'hover:bg-linen-100');
+            }
+          }
+        });
+
+        if (updateHash) {
+          history.replaceState(null, '', `#${targetRoute}`);
+        }
+
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigateTo(route, true);
+          }
+        });
+      });
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        const hashRoute = window.location.hash.replace('#', '').toLowerCase();
+        navigateTo(hashRoute || 'home', false);
+      });
+
+      const initialRoute = window.location.hash.replace('#', '').toLowerCase() || 'home';
+      navigateTo(initialRoute, false);
+
+      // Interactive Community Support Programs Explorer
+      const programData = {
+        pantry: {
+          title: 'Neighbor Pantry Boxes & Rural Mobile Deliveries',
+          badge: 'Year-Round Relief',
+          desc: 'Bi-weekly pantry distributions and volunteer home drop-offs providing shelf-stable staples, fresh Kentucky produce, and household essentials to families and homebound neighbors across Green County.',
+          tags: ['Bi-Weekly Food Boxes', 'Homebound Delivery', 'Local Farm Partnerships'],
+          cta: 'Request Pantry Assistance or Volunteer \u2192'
+        },
+        seniors: {
+          title: 'Older Adult Wellness, Heating & Home Safety Support',
+          badge: 'Elder Stewardship',
+          desc: 'Seasonal winter firewood and heating bill assistance, minor porch and ramp safety repairs, and friendly volunteer wellness check-ins for Greensburg seniors living independently.',
+          tags: ['Winter Heating Relief', 'Ramp & Safety Repairs', 'Senior Check-In Calls'],
+          cta: 'Refer a Senior Neighbor for Support \u2192'
+        },
+        families: {
+          title: 'Back-to-School Readiness & Emergency Family Care',
+          badge: 'Family Stability',
+          desc: 'Providing local school children with backpacks, winter coats, and learning supplies, alongside rapid micro-relief when rural families experience storm damage or sudden medical hardship.',
+          tags: ['School Supply Drives', 'Winter Coat Program', 'Crisis Bridge Relief'],
+          cta: 'Support Local Youth & Families \u2192'
+        }
+      };
+
+      const programTabs = document.querySelectorAll('.program-tab');
+      const progTitle = document.getElementById('prog-title');
+      const progBadge = document.getElementById('prog-badge');
+      const progDesc = document.getElementById('prog-desc');
+      const progTags = document.getElementById('prog-tags');
+      const progCta = document.getElementById('prog-cta');
+
+      programTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-program');
+          const content = programData[key];
+          if (!content) return;
+
+          programTabs.forEach((btn) => {
+            const isSelected = btn === tab;
+            btn.classList.toggle('bg-hearth-900', isSelected);
+            btn.classList.toggle('text-white', isSelected);
+            btn.classList.toggle('border-hearth-900', isSelected);
+            btn.classList.toggle('bg-linen-50', !isSelected);
+            btn.classList.toggle('text-hearth-950', !isSelected);
+            btn.classList.toggle('border-linen-200', !isSelected);
+          });
+
+          if (progTitle) progTitle.textContent = content.title;
+          if (progBadge) progBadge.textContent = content.badge;
+          if (progDesc) progDesc.textContent = content.desc;
+          if (progCta) progCta.textContent = content.cta;
+          if (progTags) {
+            progTags.innerHTML = content.tags
+              .map((tag) => `<span class="px-3 py-1 rounded-lg bg-white border border-linen-200 text-hearth-950 text-xs font-semibold">${tag}</span>`)
+              .join('');
+          }
+        });
+      });
+
+      // One-Click Copy Email on Contact Page
+      const copyEmailBtn = document.getElementById('copy-email-btn');
+      const copyEmailLabel = document.getElementById('copy-email-label');
+      if (copyEmailBtn && copyEmailLabel) {
+        copyEmailBtn.addEventListener('click', () => {
+          const emailText = 'query@altapasshandstogether.bond';
+          const tempArea = document.createElement('textarea');
+          tempArea.value = emailText;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            copyEmailLabel.textContent = 'Copied to Clipboard!';
+            setTimeout(() => {
+              copyEmailLabel.textContent = 'Copy Email Address';
+            }, 2500);
+          } catch (err) {
+            copyEmailLabel.textContent = emailText;
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Interactive Contact Form Validation & Confirmation
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      if (contactForm && contactFeedback) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const topic = document.getElementById('contact-topic').value;
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !message) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-ochre-500 bg-ochre-50 text-ochre-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please complete your name, email address, and message before submitting.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailRegex.test(email)) {
+            contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-ochre-500 bg-ochre-50 text-ochre-700 text-sm font-medium';
+            contactFeedback.textContent = 'Please enter a valid email address.';
+            contactFeedback.classList.remove('hidden');
+            return;
+          }
+
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeTopic = topic.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+          contactFeedback.className = 'mb-6 p-4 rounded-2xl border border-hearth-700 bg-hearth-50 text-hearth-950 text-sm';
+          contactFeedback.innerHTML = `
+            <p class="font-bold mb-1">Thank you, ${safeName}!</p>
+            <p>Your message regarding <strong>${safeTopic}</strong> has been received by <strong>ALTAPASS HANDS TOGETHER CORP</strong>. For direct correspondence, you may also email <a href="mailto:query@altapasshandstogether.bond" class="text-ochre-700 underline font-semibold">query@altapasshandstogether.bond</a>.</p>
+          `;
+          contactFeedback.classList.remove('hidden');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
